@@ -1,0 +1,7 @@
+{
+    "name": "Mago",
+    "version": "0.0.1",
+    "overrides": [
+        "config"
+    ]
+}

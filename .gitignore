@@ -1,0 +1,13 @@
+/*
+!/.gitignore
+
+!/pakku.json
+!/pakku-lock.json
+
+!/options.txt
+!/config/
+!/defaultconfigs/
+
+/config/*.bak
+/config/packetfixer.properties
+/config/*.jar
