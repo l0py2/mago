@@ -2,7 +2,7 @@
 	// Enable Recipe Viewer support (EMI/REI/JEI)
 	"enableRecipeViewer": true,
 	// Enable Experimental Features
-	"enableExperimentalFeatures": false,
+	"enableExperimentalFeatures": true,
 	// Enable debug log, may spam your server console, but allows developer(s) to get extra context on what is going on
 	"debugLog": false,
 	// Merge CobbleGen recipe categories into EMI's World Interaction category
@@ -23,7 +23,7 @@
 		// Disable Create's pipe support
 		"disablePipe": false,
 		// Disable CobbleGen's built-in Create plugin
-		"disablePlugin": true,
+		"disablePlugin": false,
 	},
 	// Whether or not to check other position for modifier block, default is 'false', meaning the mod will only check for modifier below the generated block
 	"lenientModifier": false,
