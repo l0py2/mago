@@ -64,6 +64,9 @@
     "entity": true,
     "entity_variant": true
   },
+  "fluidlogistics": {
+    "snow_golem_freezer_icon": true
+  },
   "jade": {
     "coordinates.rel": false,
     "registry_name.special": false,
