@@ -8,6 +8,121 @@
     },
     "projects": [
         {
+            "pakku_id": "n3WruXlTjZvBh8yP",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "advanced-core-info"
+            },
+            "name": {
+                "modrinth": "Advanced Core Info (ACI)"
+            },
+            "id": {
+                "modrinth": "BaR4ijFC"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/BaR4ijFC/versions/568y4Xkr/AdvancedCoreInfo-neoforge-1.21.1-1.6.0.jar",
+                    "id": "568y4Xkr",
+                    "parent_id": "BaR4ijFC",
+                    "hashes": {
+                        "sha512": "09bf017c0bd7592fb20fd10f9fa6589a7ac0dd148a2cc68194b1bc0573cb2e956ce9f3164365bf5311ef9474646e03084af1ccbaf8fb91c92edc44af55c44104",
+                        "sha1": "cef33f3d62e5c8a7b0522b3f5ed0b93164c3f905"
+                    },
+                    "required_dependencies": [],
+                    "size": 276565,
+                    "date_published": "2026-11-25T21:09:16.320030Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "Q8qzqc1LPVDRdBQL",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "advanced-loot-info"
+            },
+            "name": {
+                "modrinth": "Advanced Loot Info (ALI)"
+            },
+            "id": {
+                "modrinth": "PEPVViac"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/PEPVViac/versions/Lg9nr5Un/AdvancedLootInfo-neoforge-1.21.1-2.6.0.jar",
+                    "id": "Lg9nr5Un",
+                    "parent_id": "PEPVViac",
+                    "hashes": {
+                        "sha512": "91415f627d322881b8d6867ca5139e5307e8090e4b72859232cd0321df2aa9b92bae8e5ec68df753c567e2d6cccefad836fef68304f282faacd3f00d80c20a1d",
+                        "sha1": "d378bfb3264970841ae1691fea81724773a38954"
+                    },
+                    "required_dependencies": [
+                        "BaR4ijFC"
+                    ],
+                    "size": 767058,
+                    "date_published": "2026-11-25T21:09:30.510177Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "CD49vfb4gSk3roSH",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "advanced-worldgen-info"
+            },
+            "name": {
+                "modrinth": "Advanced Worldgen Info (AWI)"
+            },
+            "id": {
+                "modrinth": "Ru0LLQdN"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "AdvancedWorldgenInfo-neoforge-1.21.1-1.3.3.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/Ru0LLQdN/versions/GLybIhKz/AdvancedWorldgenInfo-neoforge-1.21.1-1.3.3.jar",
+                    "id": "GLybIhKz",
+                    "parent_id": "Ru0LLQdN",
+                    "hashes": {
+                        "sha512": "51c6fdda6281f4c15e101357c3c220fa07b717a4eb7d3ca3ac2da5c481d5ed72f4a7bcc7d211b7b26ada8ec32b508ef8c2cd88deea2cb947db0def1365a7767e",
+                        "sha1": "de357c681813af39419d0cc2d05905111c3bab4f"
+                    },
+                    "required_dependencies": [
+                        "BaR4ijFC"
+                    ],
+                    "size": 504480,
+                    "date_published": "2026-11-25T21:09:43.078668Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "cDuTqpo3LiU0dNm0",
             "type": "MOD",
             "side": "CLIENT",
@@ -85,6 +200,44 @@
             ]
         },
         {
+            "pakku_id": "9Tn8J39jTc57oel4",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "cobblegen"
+            },
+            "name": {
+                "modrinth": "CobbleGen"
+            },
+            "id": {
+                "modrinth": "qRogT5Gy"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "cobblegen-5.4.12+1.21.1b5D9XBN.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/qRogT5Gy/versions/RWHNrToX/cobblegen-5.4.12+1.21.1b5D9XBN.jar",
+                    "id": "RWHNrToX",
+                    "parent_id": "qRogT5Gy",
+                    "hashes": {
+                        "sha512": "ead2a80c15b71fd8a4697b27fd5b86c47d543f7b84f25c75dadf1313ba13d6271f4bfecbc2ad42e06b000a9721e6c15db802aceb3b9b8be51881d26c646ea881",
+                        "sha1": "f7e9e9659e52bef28bbb8da553a7af9c15a21765"
+                    },
+                    "required_dependencies": [],
+                    "size": 555956,
+                    "date_published": "2026-11-26T12:59:42.395763Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "PJpdO2kh8XQDtFtO",
             "type": "MOD",
             "side": "BOTH",
@@ -123,6 +276,43 @@
             ]
         },
         {
+            "pakku_id": "AQNQYIxNmBV8oW1o",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "emi"
+            },
+            "name": {
+                "modrinth": "EMI"
+            },
+            "id": {
+                "modrinth": "fRiHVvU7"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "emi-1.1.24+1.21.1+neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/fRiHVvU7/versions/5sIPA1To/emi-1.1.24+1.21.1+neoforge.jar",
+                    "id": "5sIPA1To",
+                    "parent_id": "fRiHVvU7",
+                    "hashes": {
+                        "sha512": "f4c45ed686fe617311d6debadcb6ace5963e66f8cfe0cfed398231f081f87407070efc7a73c8b695d158f1d87a97180737b9107a46771e77df2bc9a7dc715ebd",
+                        "sha1": "3fd494b37027dfbc7f78414d7cbf251c9eb6738a"
+                    },
+                    "required_dependencies": [],
+                    "size": 1111538,
+                    "date_published": "2026-05-13T06:21:14.878169Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "LAzaPxbwcX50N7Io",
             "type": "MOD",
             "side": "BOTH",
@@ -156,6 +346,43 @@
                     "required_dependencies": [],
                     "size": 121559,
                     "date_published": "2026-01-25T12:59:45.271417Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "NVjfS4t2uttSS3ZY",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "jade"
+            },
+            "name": {
+                "modrinth": "Jade 🔍"
+            },
+            "id": {
+                "modrinth": "nvQzSEkH"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Jade-1.21.1-NeoForge-15.10.6.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/nvQzSEkH/versions/eYz2YBGT/Jade-1.21.1-NeoForge-15.10.6.jar",
+                    "id": "eYz2YBGT",
+                    "parent_id": "nvQzSEkH",
+                    "hashes": {
+                        "sha512": "dad9755dce8d85d914fc4df2baa0211f13e5839a71c1925fdd01f69081a95e30a2934e6273f8b01f0169adebe7a9dae57a8d904de0c4cb36dc17369bb474f0f2",
+                        "sha1": "88ee316e68900080b017f60c12162e2731924cf8"
+                    },
+                    "required_dependencies": [],
+                    "size": 726853,
+                    "date_published": "2026-08-06T23:11:55.577664Z"
                 }
             ]
         },
@@ -364,6 +591,198 @@
             ]
         },
         {
+            "pakku_id": "usxEXXMMO9hIYSz8",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "placebo"
+            },
+            "name": {
+                "modrinth": "Placebo"
+            },
+            "id": {
+                "modrinth": "tCkE8p2N"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "Placebo-1.21.1-9.9.4.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/tCkE8p2N/versions/B5zbSVlT/Placebo-1.21.1-9.9.4.jar",
+                    "id": "B5zbSVlT",
+                    "parent_id": "tCkE8p2N",
+                    "hashes": {
+                        "sha512": "4f3a9c5974132f3638c262c56b0c2886df2bc58027c961aa11d06d0ae2e608b63f24f949b2f8c240989e2a1bfe303fd237c5f2d49269453ad6c2ff1f85f2c648",
+                        "sha1": "007d52a42020a331d5272495f6d676e0ad1a2c13"
+                    },
+                    "required_dependencies": [],
+                    "size": 326063,
+                    "date_published": "2026-10-13T02:09:52.058831Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "vOXR9VucXBjVRNpM",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "reliable-advancements"
+            },
+            "name": {
+                "modrinth": "Reliable Advancements"
+            },
+            "id": {
+                "modrinth": "xVwaUG1g"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reliable_advancements-6.4.0+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/xVwaUG1g/versions/EAtzQHMJ/reliable_advancements-6.4.0+1.21.1-neoforge.jar",
+                    "id": "EAtzQHMJ",
+                    "parent_id": "xVwaUG1g",
+                    "hashes": {
+                        "sha512": "f0ed22edb8148c905f56e7668db7c1d90db8cdbcd00a8d22b7dd96d15df06200c3347e3533f591473a9175193d7cd17baaf073c4b51124052dd64d02e01dc469",
+                        "sha1": "4b7f048548a379a88c6231b50ad246a43dc8a04b"
+                    },
+                    "required_dependencies": [],
+                    "size": 742646,
+                    "date_published": "2026-11-20T00:11:19.196616Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "B1t2r3dBC8pQpRhJ",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "reliable-recipes"
+            },
+            "name": {
+                "modrinth": "Reliable Recipes"
+            },
+            "id": {
+                "modrinth": "Hl4ARA1z"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reliable_recipes-3.9.0+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Hl4ARA1z/versions/Uydw8VgL/reliable_recipes-3.9.0+1.21.1-neoforge.jar",
+                    "id": "Uydw8VgL",
+                    "parent_id": "Hl4ARA1z",
+                    "hashes": {
+                        "sha512": "37b3e43e6a16082fae4aa6115a6ffc8d0f3f87847072265b46b3a51c8130aebdfdf346ac3624bcecb4313de8564d8ca5be7058e39e9f2df536cbd2af86df8d51",
+                        "sha1": "2ad0e58194c72177659330aa58538ebeb0c9e486"
+                    },
+                    "required_dependencies": [],
+                    "size": 225231,
+                    "date_published": "2026-11-12T00:16:16.959745Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "RKTdyY5vLpZnJJch",
+            "pakku_links": [
+                "B1t2r3dBC8pQpRhJ"
+            ],
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "reliable-remover"
+            },
+            "name": {
+                "modrinth": "Reliable Remover"
+            },
+            "id": {
+                "modrinth": "pLxsKvNt"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reliable_remover-3.9.4+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/pLxsKvNt/versions/s6VYI2JD/reliable_remover-3.9.4+1.21.1-neoforge.jar",
+                    "id": "s6VYI2JD",
+                    "parent_id": "pLxsKvNt",
+                    "hashes": {
+                        "sha512": "bdcd6a794b5fc4a2b8f3230bd9c9ecef75792044a940e410a516968a03b0a0b87000183f0f1aa1973a653fada710253f3f6509fc96844480afef20dac82c3981",
+                        "sha1": "d2e47532666a0fc983e9d527ede9e79d8dd3e40b"
+                    },
+                    "required_dependencies": [
+                        "Hl4ARA1z"
+                    ],
+                    "size": 202087,
+                    "date_published": "2026-11-25T08:00:13.828418Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "rwrxidmaXvfMkEvr",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "reliable-replacer"
+            },
+            "name": {
+                "modrinth": "Reliable Replacer"
+            },
+            "id": {
+                "modrinth": "swDAEYpN"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reliable_replacer-1.9.1+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/swDAEYpN/versions/iTjEToUM/reliable_replacer-1.9.1+1.21.1-neoforge.jar",
+                    "id": "iTjEToUM",
+                    "parent_id": "swDAEYpN",
+                    "hashes": {
+                        "sha512": "190c618363515d20a71772caffbfeb272e9ff9b654813ea466b0f91632091c74b766941e4d476fcbf77e25c9c0bfafe86e4a1e05ecb7cc8f147a797da0f59900",
+                        "sha1": "274aa3e074d435db20396be1e865236db220e551"
+                    },
+                    "required_dependencies": [],
+                    "size": 174457,
+                    "date_published": "2026-11-25T01:17:15.779168Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "RB6PPd9oibfsemoZ",
             "type": "MOD",
             "side": "CLIENT",
@@ -397,6 +816,84 @@
                     "required_dependencies": [],
                     "size": 1292934,
                     "date_published": "2026-08-28T20:55:02.593669Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "261FpMIiC5QUEOss",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "toast-control"
+            },
+            "name": {
+                "modrinth": "Toast Control"
+            },
+            "id": {
+                "modrinth": "CnOG2wlS"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ToastControl-1.21.1-9.0.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/CnOG2wlS/versions/jXHDAUrd/ToastControl-1.21.1-9.0.1.jar",
+                    "id": "jXHDAUrd",
+                    "parent_id": "CnOG2wlS",
+                    "hashes": {
+                        "sha512": "544965f940c3b3eb856a57e9d35c79b7a88b9562a82a39618247b796037f7f4a83279f1effa08557a1a1d363f6169429b265e8645d5bb89578b32fdf22e4ee39",
+                        "sha1": "47f9b3eb9e499996c77a7567c85e6bb9d3d51be8"
+                    },
+                    "required_dependencies": [
+                        "tCkE8p2N"
+                    ],
+                    "size": 21072,
+                    "date_published": "2026-06-19T01:57:17.208535Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "37rozlMairuklZ2b",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "tmrv"
+            },
+            "name": {
+                "modrinth": "TooManyRecipeViewers"
+            },
+            "id": {
+                "modrinth": "yFypjcfd"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "toomanyrecipeviewers-0.9.0+mc.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/yFypjcfd/versions/pEhG9g9P/toomanyrecipeviewers-0.9.0+mc.21.1.jar",
+                    "id": "pEhG9g9P",
+                    "parent_id": "yFypjcfd",
+                    "hashes": {
+                        "sha512": "d3f628928fd823dd65ffdfcf8097b5af873287616e85ce3bab7e777f6db5d5edbb792f509b8ac33e786191b5a53ea6fd8e72eab1ccaa738582ea45cdfccaa0b7",
+                        "sha1": "d82ca1db3f4323534b1ce5f43b94a5ae31f65edb"
+                    },
+                    "required_dependencies": [
+                        "fRiHVvU7"
+                    ],
+                    "size": 1241625,
+                    "date_published": "2026-06-28T20:48:09.478880Z"
                 }
             ]
         },
