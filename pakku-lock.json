@@ -1298,6 +1298,43 @@
             ]
         },
         {
+            "pakku_id": "MSri5OJ8E1eiZyy4",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "in-control"
+            },
+            "name": {
+                "modrinth": "In Control!"
+            },
+            "id": {
+                "modrinth": "KpICtuVx"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "incontrol-1.21-10.3.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/KpICtuVx/versions/22Tx0R5U/incontrol-1.21-10.3.1.jar",
+                    "id": "22Tx0R5U",
+                    "parent_id": "KpICtuVx",
+                    "hashes": {
+                        "sha512": "01badad6c113df643759e1731b51a1fbb740e02cc160d2c1874f3b01fca471a0669cc3855952f69b6369530178fe0f5e9dce62cc9fdb26fd704a943567843b4d",
+                        "sha1": "38c9f98088c926fce07901251963a75c3b101491"
+                    },
+                    "required_dependencies": [],
+                    "size": 357912,
+                    "date_published": "2026-10-25T12:43:10.465766Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "5AB8qw7cYv7XSfFW",
             "type": "MOD",
             "side": "BOTH",
@@ -2071,6 +2108,45 @@
                     "required_dependencies": [],
                     "size": 1292934,
                     "date_published": "2026-08-28T20:55:02.593669Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "06Y56M22IxyFLXup",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-steam-n-rails-1.21.1"
+            },
+            "name": {
+                "modrinth": "Steam 'n' Rails Neoforge"
+            },
+            "id": {
+                "modrinth": "L3Jv0QZI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                    "id": "czVeSmZo",
+                    "parent_id": "L3Jv0QZI",
+                    "hashes": {
+                        "sha512": "def5c767467bf7863e2efc1a8cc3bf3442e1090ee1504e447c4120b9ff4ff6780de93d2a7d1bf696cd19407010d465b99f00bbf780776b0a9648804fa1b45f75",
+                        "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc"
+                    ],
+                    "size": 18728584,
+                    "date_published": "2026-07-27T18:47:19.656814Z"
                 }
             ]
         },
