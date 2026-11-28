@@ -4,13 +4,10 @@
 		"mob": [
 			"minecraft:bee",
 			"minecraft:chicken",
-			"minecraft:cod",
 			"minecraft:cow",
-			"minecraft:glow_squid",
-			"minecraft:pig",
-			"minecraft:salmon",
 			"minecraft:sheep",
-			"minecraft:squid"
+			"minecraft:squid",
+			"minecraft:glow_squid"
 		],
 		"result": "default"
 	},

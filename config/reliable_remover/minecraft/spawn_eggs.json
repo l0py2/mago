@@ -6,13 +6,10 @@
 		"items": [
 			"minecraft:bee_spawn_egg",
 			"minecraft:chicken_spawn_egg",
-			"minecraft:cod_spawn_egg",
 			"minecraft:cow_spawn_egg",
-			"minecraft:glow_squid_spawn_egg",
-			"minecraft:pig_spawn_egg",
-			"minecraft:salmon_spawn_egg",
 			"minecraft:sheep_spawn_egg",
-			"minecraft:squid_spawn_egg"
+			"minecraft:squid_spawn_egg",
+			"minecraft:glow_squid_spawn_egg"
 		]
 	}
 }
