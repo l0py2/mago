@@ -237,6 +237,81 @@
             ]
         },
         {
+            "pakku_id": "S7F44c1Ef6gVaUIi",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "bank-storage"
+            },
+            "name": {
+                "modrinth": "Bank Storage"
+            },
+            "id": {
+                "modrinth": "RyNZlwbP"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "bankstorage-1.7.0+1.21.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/RyNZlwbP/versions/MErzm9TU/bankstorage-1.7.0+1.21.jar",
+                    "id": "MErzm9TU",
+                    "parent_id": "RyNZlwbP",
+                    "hashes": {
+                        "sha512": "e2be3307e5d7496858f9b9c49406385eb264a782d3be0dbfcb8251d89e876000b090a064263bd033f2586318bf52d7ac26410616a30b2c2bef5e6c9489e919dc",
+                        "sha1": "bb5540ba5d6016410a984d448389d6d48412d617"
+                    },
+                    "required_dependencies": [],
+                    "size": 254339,
+                    "date_published": "2026-10-09T19:49:01.202185Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "0w8WZ5LxosorgJaB",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "better-advanced-tooltips"
+            },
+            "name": {
+                "modrinth": "Better Advanced Tooltips"
+            },
+            "id": {
+                "modrinth": "iHLDc0eo"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "better-advanced-tooltips-2101.1.0-build.5.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/iHLDc0eo/versions/uPFbnD32/better-advanced-tooltips-2101.1.0-build.5.jar",
+                    "id": "uPFbnD32",
+                    "parent_id": "iHLDc0eo",
+                    "hashes": {
+                        "sha512": "05b5cdad948d1735eab7a67a16aaf32814678c392014ec2ada61b8341c0ed1c1ac181cab1de9da3f2c4632592f4a1a5db254bd0543e6778897c8ccd260894142",
+                        "sha1": "5b73537b908764f2d3fd593a0f56a8b1b034bc50"
+                    },
+                    "required_dependencies": [],
+                    "size": 37653,
+                    "date_published": "2026-08-04T14:08:57.395935Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "cDuTqpo3LiU0dNm0",
             "type": "MOD",
             "side": "CLIENT",
@@ -2112,6 +2187,44 @@
             ]
         },
         {
+            "pakku_id": "uaZPP0XrpAPfsSbb",
+            "type": "MOD",
+            "side": "CLIENT",
+            "slug": {
+                "modrinth": "spyglass-improvements"
+            },
+            "name": {
+                "modrinth": "Spyglass Improvements"
+            },
+            "id": {
+                "modrinth": "Z6ykjRlM"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "spyglass_improvements-1.5.7+mc1.21+neoforge.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/Z6ykjRlM/versions/F2s6rUr5/spyglass_improvements-1.5.7+mc1.21+neoforge.jar",
+                    "id": "F2s6rUr5",
+                    "parent_id": "Z6ykjRlM",
+                    "hashes": {
+                        "sha512": "6b4933795f3fda0d8c042c35c8f95ce47db88f2ec06b15a6c803298e660a1cb18223ed5fcb96d15aeabde540abf050f3a19ca23ebad4d060afc8860174af937f",
+                        "sha1": "c7a2041f23f99a289fa2307774a2709e42d3d591"
+                    },
+                    "required_dependencies": [],
+                    "size": 62864,
+                    "date_published": "2024-08-16T10:52:32.904324Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "06Y56M22IxyFLXup",
             "type": "MOD",
             "side": "BOTH",
@@ -2227,6 +2340,43 @@
                     "required_dependencies": [],
                     "size": 216678,
                     "date_published": "2026-09-05T09:16:14.435257Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "RQVukU8Pi9G823Cl",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "tank-storage"
+            },
+            "name": {
+                "modrinth": "Tank Storage"
+            },
+            "id": {
+                "modrinth": "4tkhj6x9"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tankstorage-1.1.1+1.21.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/4tkhj6x9/versions/uYBoEv1K/tankstorage-1.1.1+1.21.jar",
+                    "id": "uYBoEv1K",
+                    "parent_id": "4tkhj6x9",
+                    "hashes": {
+                        "sha512": "72a05a6c1b98129d19c4d9c101599d3bc217eb72cbcbcffc33e928788122afb02c09fea17c7c49abbea169e6772f567ed6d85db2152c6cdcb938737c58cf8e92",
+                        "sha1": "ca83525e78f37f4cac29fa7878a7aabf799b1625"
+                    },
+                    "required_dependencies": [],
+                    "size": 211682,
+                    "date_published": "2025-09-05T15:12:29.439253Z"
                 }
             ]
         },
