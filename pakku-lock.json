@@ -1173,6 +1173,44 @@
             ]
         },
         {
+            "pakku_id": "BafN6tisqnsbW7iL",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "customoreveins"
+            },
+            "name": {
+                "modrinth": "Custom Ore Veins"
+            },
+            "id": {
+                "modrinth": "rMWqXxl3"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "customoreveins-neoforge-1.0.1.jar",
+                    "mc_versions": [
+                        "1.21",
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/rMWqXxl3/versions/4cJ6vHVm/customoreveins-neoforge-1.0.1.jar",
+                    "id": "4cJ6vHVm",
+                    "parent_id": "rMWqXxl3",
+                    "hashes": {
+                        "sha512": "ae266119dc640d8e17f7cc39cf187f517cbe2c0984b399a2bc0eea99fb7326f72d3bf2b45188034e752d273ba46c407c5281f66c111e989d55adc4ccb1e65ba2",
+                        "sha1": "d615e7e3753988f6dbc106a566e4690c8d795b14"
+                    },
+                    "required_dependencies": [],
+                    "size": 28462,
+                    "date_published": "2025-12-29T12:27:25.766277Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "AQNQYIxNmBV8oW1o",
             "type": "MOD",
             "side": "CLIENT",
@@ -1254,6 +1292,46 @@
                     "required_dependencies": [],
                     "size": 21169,
                     "date_published": "2025-12-19T12:16:29.002490Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "nhLb8Rf656TdkYiv",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "experience-obliterator"
+            },
+            "name": {
+                "modrinth": "Experience Obliterator"
+            },
+            "id": {
+                "modrinth": "TmZqgslV"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "experience_obliterator-2.2.0+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/TmZqgslV/versions/S1SLPj3I/experience_obliterator-2.2.0+1.21.1-neoforge.jar",
+                    "id": "S1SLPj3I",
+                    "parent_id": "TmZqgslV",
+                    "hashes": {
+                        "sha512": "b7b7fb110be6d472f10560c0534eb42c3ecc21ee2c77a6c459491c9b5b6b32bded6d250bd78f349c4b0e8a87a6317e1cf14ae15765a991eab136925b1f59a278",
+                        "sha1": "4df0eb7cd18b9afac0b6725fa00dc144b327b6b8"
+                    },
+                    "required_dependencies": [
+                        "1eAoo2KR"
+                    ],
+                    "size": 193178,
+                    "date_published": "2026-11-08T22:12:15.143554Z"
                 }
             ]
         },
