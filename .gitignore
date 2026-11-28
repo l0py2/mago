@@ -9,5 +9,7 @@
 !/defaultconfigs/
 
 /config/*.bak
+/config/featurify
+/config/structurify
 /config/packetfixer.properties
 /config/*.jar

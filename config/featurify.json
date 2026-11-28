@@ -1,9 +1,26 @@
 {
   "config_version": "2.0.17",
-  "config_datetime": "2026-11-27_19-28-53",
+  "config_datetime": "2026-11-28_23-36-55",
   "global": {
     "disable_all_placed_features": false
   },
-  "placed_features": [],
+  "placed_features": [
+    {
+      "name": "minecraft:desert_well",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:monster_room",
+      "is_disabled": true
+    },
+    {
+      "name": "minecraft:monster_room_deep",
+      "is_disabled": true
+    },
+    {
+      "name": "terralith:cave/infested/dungeon_extra",
+      "is_disabled": true
+    }
+  ],
   "biomes": []
 }
