@@ -7,27 +7,39 @@
 		"block": [
 			{
 				"namespace": ".*",
-				"path": "loot_table/archaeology/.*"
+				"path": "^loot_table/archaeology/.*"
 			},
 			{
 				"namespace": ".*",
-				"path": "loot_table/chests/.*"
+				"path": "^loot_table/chests/.*"
 			},
 			{
 				"namespace": ".*",
-				"path": "loot_table/dispensers/.*"
+				"path": "^loot_table/dispensers/.*"
 			},
 			{
 				"namespace": ".*",
-				"path": "loot_table/equipment/.*"
+				"path": "^loot_table/entities/.*"
 			},
 			{
 				"namespace": ".*",
-				"path": "loot_table/pots/.*"
+				"path": "^loot_table/equipment/.*"
 			},
 			{
 				"namespace": ".*",
-				"path": "loot_table/spawners/.*"
+				"path": "^loot_table/gameplay/.*"
+			},
+			{
+				"namespace": ".*",
+				"path": "^loot_table/pots/.*"
+			},
+			{
+				"namespace": ".*",
+				"path": "^loot_table/shearing/.*"
+			},
+			{
+				"namespace": ".*",
+				"path": "^loot_table/spawners/.*"
 			}
 		]
 	}

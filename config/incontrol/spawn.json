@@ -1,18 +1,6 @@
 [
 	{
 		"when": "onjoin",
-		"mob": [
-			"minecraft:bee",
-			"minecraft:chicken",
-			"minecraft:cow",
-			"minecraft:sheep",
-			"minecraft:squid",
-			"minecraft:glow_squid"
-		],
-		"result": "default"
-	},
-	{
-		"when": "onjoin",
 		"mod": "minecraft",
 		"result": "deny"
 	}
