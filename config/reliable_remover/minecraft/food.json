@@ -1,0 +1,14 @@
+{
+	"action": "remove",
+	"items": [
+		"#c:foods",
+		"#c:drinks",
+		"#c:potions"
+	],
+	"not": {
+		"items": [
+			"minecraft:milk_bucket",
+			"minecraft:honey_bottle"
+		]
+	}
+}

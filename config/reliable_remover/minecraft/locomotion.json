@@ -1,0 +1,13 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/minecraft:.*_boat/",
+		"/minecraft:.*_raft/"
+	],
+	"items": [
+		"minecraft:elytra",
+		"minecraft:saddle",
+		"minecraft:carrot_on_a_stick",
+		"minecraft:warped_fungus_on_a_stick"
+	]
+}

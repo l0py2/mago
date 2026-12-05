@@ -1,0 +1,11 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/.*:music_disc_.*/"
+	],
+	"items": [
+		"minecraft:disc_fragment_5",
+		"minecraft:jukebox",
+		"minecraft:goat_horn"
+	]
+}

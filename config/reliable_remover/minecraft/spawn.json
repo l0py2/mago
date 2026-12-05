@@ -1,0 +1,22 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/minecraft:.*_spawn_egg/"
+	],
+	"items": [
+		"minecraft:frogspawn",
+		"minecraft:spawner",
+		"minecraft:trial_spawner",
+		"minecraft:egg",
+		"minecraft:cod_bucket",
+		"minecraft:salmon_bucket",
+		"minecraft:tropical_fish_bucket",
+		"minecraft:pufferfish_bucket",
+		"minecraft:axolotl_bucket",
+		"minecraft:tadpole_bucket",
+		"minecraft:dragon_egg"
+	],
+	"not": {
+		"items": ["minecraft:bee_spawn_egg"]
+	}
+}

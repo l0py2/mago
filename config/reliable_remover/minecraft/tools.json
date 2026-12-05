@@ -1,0 +1,19 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/minecraft:(?!netherite).*_shovel/",
+		"/minecraft:(?!netherite).*_pickaxe/",
+		"/minecraft:(?!netherite).*_axe/",
+		"/minecraft:(?!netherite).*_hoe/",
+		"/minecraft:.*_sword/"
+	],
+	"items": [
+		"minecraft:fishing_rod",
+		"minecraft:brush",
+		"minecraft:trident",
+		"minecraft:mace",
+		"minecraft:shield",
+		"minecraft:totem_of_undying",
+		"minecraft:tipped_arrow"
+	]
+}
