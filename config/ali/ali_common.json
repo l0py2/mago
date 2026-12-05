@@ -39,7 +39,9 @@
 		{
 			"key": "ali:trade_loot",
 			"icon": "minecraft:emerald_block",
-			"hide": true
+			"pattern": [
+				".*"
+			]
 		}
 	],
 	"disabledEntities": [],

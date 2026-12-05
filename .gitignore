@@ -13,3 +13,12 @@
 /config/structurify
 /config/packetfixer.properties
 /config/*.jar
+
+!/kubejs/
+/kubejs/*
+
+!/kubejs/startup_scripts
+!/kubejs/server_scripts
+!/kubejs/client_scripts
+!/kubejs/data
+!/kubejs/assets

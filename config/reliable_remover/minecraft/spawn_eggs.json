@@ -1,5 +1,8 @@
 {
 	"action": "remove",
 	"patterns": ["/minecraft:.*_spawn_egg/"],
-	"items": ["minecraft:frogspawn"]
+	"items": ["minecraft:frogspawn"],
+	"not": {
+		"items": ["minecraft:bee_spawn_egg"]
+	}
 }
