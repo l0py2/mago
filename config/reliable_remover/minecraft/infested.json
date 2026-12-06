@@ -1,0 +1,37 @@
+[
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_stone"],
+		"replace_with": "minecraft:stone"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_cobblestone"],
+		"replace_with": "minecraft:cobblestone"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_stone_bricks"],
+		"replace_with": "minecraft:stone_bricks"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_mossy_stone_bricks"],
+		"replace_with": "minecraft:mossy_stone_bricks"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_cracked_stone_bricks"],
+		"replace_with": "minecraft:cracked_stone_bricks"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_chiseled_stone_bricks"],
+		"replace_with": "minecraft:chiseled_stone_bricks"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:infested_deepslate"],
+		"replace_with": "minecraft:deepslate"
+	}
+]

@@ -1,6 +1,6 @@
 {
   "config_version": "2.0.17",
-  "config_datetime": "2026-12-05_17-18-24",
+  "config_datetime": "2026-12-06_15-18-55",
   "global": {
     "disable_all_placed_features": false
   },
@@ -15,10 +15,6 @@
     },
     {
       "name": "minecraft:monster_room_deep",
-      "is_disabled": true
-    },
-    {
-      "name": "terralith:cave/infested/dungeon_extra",
       "is_disabled": true
     }
   ],

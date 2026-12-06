@@ -1,0 +1,30 @@
+[
+	{
+		"inputs": ["minecraft:infested_stone"],
+		"output": "minecraft:stone"
+	},
+	{
+		"inputs": ["minecraft:infested_cobblestone"],
+		"output": "minecraft:cobblestone"
+	},
+	{
+		"inputs": ["minecraft:infested_stone_bricks"],
+		"output": "minecraft:stone_bricks"
+	},
+	{
+		"inputs": ["minecraft:infested_mossy_stone_bricks"],
+		"output": "minecraft:mossy_stone_bricks"
+	},
+	{
+		"inputs": ["minecraft:infested_cracked_stone_bricks"],
+		"output": "minecraft:cracked_stone_bricks"
+	},
+	{
+		"inputs": ["minecraft:infested_chiseled_stone_bricks"],
+		"output": "minecraft:chiseled_stone_bricks"
+	},
+	{
+		"inputs": ["minecraft:infested_deepslate"],
+		"output": "minecraft:deepslate"
+	}
+]

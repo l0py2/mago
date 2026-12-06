@@ -14,9 +14,7 @@
 		"minecraft:pufferfish_bucket",
 		"minecraft:axolotl_bucket",
 		"minecraft:tadpole_bucket",
-		"minecraft:dragon_egg"
-	],
-	"not": {
-		"items": ["minecraft:bee_spawn_egg"]
-	}
+		"minecraft:dragon_egg",
+		"minecraft:bee_nest"
+	]
 }

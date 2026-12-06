@@ -1,13 +1,6 @@
 [
 	{
 		"when": "onjoin",
-		"result": "default",
-		"mob": [
-			"minecraft:bee"
-		]
-	},
-	{
-		"when": "onjoin",
 		"result": "deny",
 		"mod": "minecraft"
 	}
