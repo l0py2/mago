@@ -543,6 +543,46 @@
             ]
         },
         {
+            "pakku_id": "86F9yuiQA4hNehWw",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-big-cannons"
+            },
+            "name": {
+                "modrinth": "Create Big Cannons"
+            },
+            "id": {
+                "modrinth": "GWp4jCJj"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "createbigcannons-5.11.7+mc.1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/GWp4jCJj/versions/bOiDu0LS/createbigcannons-5.11.7+mc.1.21.1.jar",
+                    "id": "bOiDu0LS",
+                    "parent_id": "GWp4jCJj",
+                    "hashes": {
+                        "sha512": "24f414dfbb973a0f4d9c9b2aa059edc7bed4d23b4f39eb1f7d23a1d6b437e3b5d64cca6e4b85ff7eb2815743fa711d54ad652bffe96d1eb1234544716006440d",
+                        "sha1": "c90ee0b2142e2c58d233e150cb3a24c7cb07eb2d"
+                    },
+                    "required_dependencies": [
+                        "B3pb093D",
+                        "LNytGWDc"
+                    ],
+                    "size": 3771506,
+                    "date_published": "2026-06-22T22:26:12.060170Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "Lzvz7yYILmwk3GYr",
             "type": "MOD",
             "side": "BOTH",
@@ -943,6 +983,171 @@
                     ],
                     "size": 2843195,
                     "date_published": "2026-11-20T09:24:51.679107Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "ysVGriIez5PKphsL",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-power-components"
+            },
+            "name": {
+                "modrinth": "Create: Power Components"
+            },
+            "id": {
+                "modrinth": "EuJEE6yz"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "power-components-1.3.0.jar",
+                    "mc_versions": [
+                        "1.21.1",
+                        "1.21.10",
+                        "1.21.11",
+                        "1.21.2",
+                        "1.21.3",
+                        "1.21.4",
+                        "1.21.5",
+                        "1.21.6",
+                        "1.21.7",
+                        "1.21.8",
+                        "1.21.9"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/EuJEE6yz/versions/W3GV5Ldp/power-components-1.3.0.jar",
+                    "id": "W3GV5Ldp",
+                    "parent_id": "EuJEE6yz",
+                    "hashes": {
+                        "sha512": "6b82f1ad6906ed2d64318ca73eb4df553b55c7be203cd5343bcb5446e420c643c0af1fc65618444546bc433cfcfc26763399fd4c9a6d00a6b4c14b68efcdcbf0",
+                        "sha1": "29c65bbba06ce84cb4bd3e23644b548105f03655"
+                    },
+                    "required_dependencies": [],
+                    "size": 165724,
+                    "date_published": "2026-10-01T22:08:58.140803Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "sLnvFe1BXDnuXtjd",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "power-grid"
+            },
+            "name": {
+                "modrinth": "Create: Power Grid"
+            },
+            "id": {
+                "modrinth": "eWiBLJ9R"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "powergrid-mc1.21.1-0.6.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/eWiBLJ9R/versions/jCkPHjmP/powergrid-mc1.21.1-0.6.2.jar",
+                    "id": "jCkPHjmP",
+                    "parent_id": "eWiBLJ9R",
+                    "hashes": {
+                        "sha512": "60307e23a27526d22bf753d387edef5a2f2a063a04a47b69e98b7f71bbad32fdf17e05f9838008e47a5999a60e5e77a91f0695215d0ab57694f0034fde9873ca",
+                        "sha1": "e09452dac8202e31f282149d45c49dcdb218bd54"
+                    },
+                    "required_dependencies": [
+                        "lhGA9TYQ",
+                        "LNytGWDc"
+                    ],
+                    "size": 5738480,
+                    "date_published": "2026-09-14T16:06:36.984405Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "RnFNpFplrRnpJKZb",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-power-chip"
+            },
+            "name": {
+                "modrinth": "Create: Power chip"
+            },
+            "id": {
+                "modrinth": "xjCy9IA8"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "powerchip-2.1.2.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/xjCy9IA8/versions/YIxQG5Q4/powerchip-2.1.2.jar",
+                    "id": "YIxQG5Q4",
+                    "parent_id": "xjCy9IA8",
+                    "hashes": {
+                        "sha512": "e760d02207048eece835f4e8f600b5ba8a995029905fa86d9b34a1910ceaa3c108fdca33a0e75ab01e0ea6fef4517e3a069c2faa7d038802a751e8c36bdd49ca",
+                        "sha1": "3e7367d5f15561294cdfc9b0cd5836f80f017000"
+                    },
+                    "required_dependencies": [
+                        "eWiBLJ9R"
+                    ],
+                    "size": 154683,
+                    "date_published": "2026-10-23T12:06:41.382303Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "MjrJe4LM0ICIOLuz",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "tfmg-community-edition"
+            },
+            "name": {
+                "modrinth": "Create: TFMG Community Edition"
+            },
+            "id": {
+                "modrinth": "hC1xYvnS"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "tfmg-1.21.1-1.3.3a-community.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/hC1xYvnS/versions/o8aSx7yp/tfmg-1.21.1-1.3.3a-community.jar",
+                    "id": "o8aSx7yp",
+                    "parent_id": "hC1xYvnS",
+                    "hashes": {
+                        "sha512": "fe59e45a6da83bad2afbec3b0f434b8791f317edefe6b53213e8dc3f75f4c8c0f37823f40ce9af463165952b983b908ad1974d4b8704e08687571925c9584d66",
+                        "sha1": "05869fc36732f40c1a23770208b0b7cb649373a6"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc"
+                    ],
+                    "size": 5631220,
+                    "date_published": "2026-11-06T21:48:33.696823Z"
                 }
             ]
         },
@@ -1989,6 +2194,43 @@
             ]
         },
         {
+            "pakku_id": "1h3VbqeHeiyqneFV",
+            "type": "MOD",
+            "side": "SERVER",
+            "slug": {
+                "modrinth": "reliable-replacer"
+            },
+            "name": {
+                "modrinth": "Reliable Replacer"
+            },
+            "id": {
+                "modrinth": "swDAEYpN"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "reliable_replacer-1.9.1+1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/swDAEYpN/versions/iTjEToUM/reliable_replacer-1.9.1+1.21.1-neoforge.jar",
+                    "id": "iTjEToUM",
+                    "parent_id": "swDAEYpN",
+                    "hashes": {
+                        "sha512": "190c618363515d20a71772caffbfeb272e9ff9b654813ea466b0f91632091c74b766941e4d476fcbf77e25c9c0bfafe86e4a1e05ecb7cc8f147a797da0f59900",
+                        "sha1": "274aa3e074d435db20396be1e865236db220e551"
+                    },
+                    "required_dependencies": [],
+                    "size": 174457,
+                    "date_published": "2026-11-25T01:17:15.779168Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "OVqznDwp2IHWsMjq",
             "type": "MOD",
             "side": "BOTH",
@@ -2027,6 +2269,43 @@
                     "required_dependencies": [],
                     "size": 980936,
                     "date_published": "2026-07-19T10:21:12.972114Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "yyotOQ8UUq9SXLq3",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "rpl"
+            },
+            "name": {
+                "modrinth": "Ritchie's Projectile Library"
+            },
+            "id": {
+                "modrinth": "B3pb093D"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/B3pb093D/versions/hZ6B2Z0x/ritchiesprojectilelib-2.1.2+mc.1.21.1-neoforge.jar",
+                    "id": "hZ6B2Z0x",
+                    "parent_id": "B3pb093D",
+                    "hashes": {
+                        "sha512": "6d64c84505a5a8fbb96d106603065465c5a2314ec09636900c5c1a31014c12fa68f1a41e758313cbf0d6f95d9a1f53bd67339020f7d8db0e184c23f66aee0330",
+                        "sha1": "ec2e4996f8bee8714173e603e379fef8a6901765"
+                    },
+                    "required_dependencies": [],
+                    "size": 76369,
+                    "date_published": "2026-02-07T08:42:23.436249Z"
                 }
             ]
         },
@@ -2252,6 +2531,45 @@
                     "required_dependencies": [],
                     "size": 62864,
                     "date_published": "2024-08-16T10:52:32.904324Z"
+                }
+            ]
+        },
+        {
+            "pakku_id": "TdrImvMxM2DX8IEu",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-steam-n-rails-1.21.1"
+            },
+            "name": {
+                "modrinth": "Steam 'n' Rails Neoforge"
+            },
+            "id": {
+                "modrinth": "L3Jv0QZI"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "beta",
+                    "url": "https://cdn.modrinth.com/data/L3Jv0QZI/versions/czVeSmZo/railways-0.3.0-beta.2+neoforge-mc1.21.1.jar",
+                    "id": "czVeSmZo",
+                    "parent_id": "L3Jv0QZI",
+                    "hashes": {
+                        "sha512": "def5c767467bf7863e2efc1a8cc3bf3442e1090ee1504e447c4120b9ff4ff6780de93d2a7d1bf696cd19407010d465b99f00bbf780776b0a9648804fa1b45f75",
+                        "sha1": "82a28ce51fdbc583477d7ae7c4c94cc6d23ec2b4"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc"
+                    ],
+                    "size": 18728584,
+                    "date_published": "2026-07-27T18:47:19.656814Z"
                 }
             ]
         },
