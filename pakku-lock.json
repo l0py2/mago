@@ -1113,45 +1113,6 @@
             ]
         },
         {
-            "pakku_id": "MjrJe4LM0ICIOLuz",
-            "type": "MOD",
-            "side": "BOTH",
-            "slug": {
-                "modrinth": "tfmg-community-edition"
-            },
-            "name": {
-                "modrinth": "Create: TFMG Community Edition"
-            },
-            "id": {
-                "modrinth": "hC1xYvnS"
-            },
-            "files": [
-                {
-                    "type": "modrinth",
-                    "file_name": "tfmg-1.21.1-1.3.3a-community.jar",
-                    "mc_versions": [
-                        "1.21.1"
-                    ],
-                    "loaders": [
-                        "neoforge"
-                    ],
-                    "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/hC1xYvnS/versions/o8aSx7yp/tfmg-1.21.1-1.3.3a-community.jar",
-                    "id": "o8aSx7yp",
-                    "parent_id": "hC1xYvnS",
-                    "hashes": {
-                        "sha512": "fe59e45a6da83bad2afbec3b0f434b8791f317edefe6b53213e8dc3f75f4c8c0f37823f40ce9af463165952b983b908ad1974d4b8704e08687571925c9584d66",
-                        "sha1": "05869fc36732f40c1a23770208b0b7cb649373a6"
-                    },
-                    "required_dependencies": [
-                        "LNytGWDc"
-                    ],
-                    "size": 5631220,
-                    "date_published": "2026-11-06T21:48:33.696823Z"
-                }
-            ]
-        },
-        {
             "pakku_id": "PJpdO2kh8XQDtFtO",
             "type": "MOD",
             "side": "BOTH",
@@ -2151,10 +2112,7 @@
             ]
         },
         {
-            "pakku_id": "H1i3WMJcCXZ9FrUn",
-            "pakku_links": [
-                "v7uLWGIHoEZjFqoR"
-            ],
+            "pakku_id": "jxGXjBwyNexLi39Q",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -2169,7 +2127,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "reliable_remover-3.9.5+1.21.1-neoforge.jar",
+                    "file_name": "reliable_remover-3.10.0+1.21.1-neoforge.jar",
                     "mc_versions": [
                         "1.21.1",
                         "1.21"
@@ -2178,18 +2136,18 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/pLxsKvNt/versions/JeNIOBHE/reliable_remover-3.9.5+1.21.1-neoforge.jar",
-                    "id": "JeNIOBHE",
+                    "url": "https://cdn.modrinth.com/data/pLxsKvNt/versions/XajLKHUz/reliable_remover-3.10.0+1.21.1-neoforge.jar",
+                    "id": "XajLKHUz",
                     "parent_id": "pLxsKvNt",
                     "hashes": {
-                        "sha512": "2d69cf2301b1824d6b60ca0d52ee87ea74348c8f07afc9aaa019f48b170ed75b273ce47c330ce7d41ca546f3f3985219b34b5c553cb20aa87bc29eb224cbdcc4",
-                        "sha1": "bf12e3463c3a35e12b317cfbf37af9c17bf159a5"
+                        "sha512": "555f6dca1ca2630cbc9aa181addc372052fdf998f5c8d7222caba86b95c1696b9f827e932ad541e0e5e110adb7efb7f8367343989aeddb5b4d0f037795f25f2d",
+                        "sha1": "921e257e9f7f1913da9e33d23a332dc619235e94"
                     },
                     "required_dependencies": [
                         "Hl4ARA1z"
                     ],
-                    "size": 202087,
-                    "date_published": "2026-12-03T22:07:26.912835Z"
+                    "size": 203883,
+                    "date_published": "2026-12-06T23:30:18.541417Z"
                 }
             ]
         },
