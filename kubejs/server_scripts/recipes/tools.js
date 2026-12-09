@@ -48,7 +48,7 @@ ServerEvents.recipes(event => {
 		{
 			A: 'minecraft:flint',
 			B: '#c:rods/wooden',
-			C: '#minecraft:planks'
+			C: '#c:stones'
 		}
 	);
 });

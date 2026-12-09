@@ -1,0 +1,6 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/create_connected:copycat_.*/"
+	]
+}
