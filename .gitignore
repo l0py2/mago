@@ -22,3 +22,5 @@
 !/kubejs/client_scripts
 !/kubejs/data
 !/kubejs/assets
+
+jsconfig.json

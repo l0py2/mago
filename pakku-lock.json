@@ -1025,6 +1025,45 @@
             ]
         },
         {
+            "pakku_id": "dqKsAcgNeZ8PvOjt",
+            "type": "MOD",
+            "side": "BOTH",
+            "slug": {
+                "modrinth": "create-pattern-schematics"
+            },
+            "name": {
+                "modrinth": "Create: Pattern Schematics"
+            },
+            "id": {
+                "modrinth": "cpqKG67r"
+            },
+            "files": [
+                {
+                    "type": "modrinth",
+                    "file_name": "create_pattern_schematics-2.0.10.jar",
+                    "mc_versions": [
+                        "1.21.1"
+                    ],
+                    "loaders": [
+                        "neoforge"
+                    ],
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/cpqKG67r/versions/VSJhIkG2/create_pattern_schematics-2.0.10.jar",
+                    "id": "VSJhIkG2",
+                    "parent_id": "cpqKG67r",
+                    "hashes": {
+                        "sha512": "c55e7d708aab59990ea123b32b5ecca3cdd8a0409e441257e87ac2bc414c15a4976ed06fb4aea3f4c216c4951f519295bb111c896642fd80520bcfc9227e24ee",
+                        "sha1": "e3dea574c3b3d590444796a42e8f7456280b1063"
+                    },
+                    "required_dependencies": [
+                        "LNytGWDc"
+                    ],
+                    "size": 221764,
+                    "date_published": "2025-10-27T09:23:07.774594Z"
+                }
+            ]
+        },
+        {
             "pakku_id": "ysVGriIez5PKphsL",
             "type": "MOD",
             "side": "BOTH",

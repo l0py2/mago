@@ -182,9 +182,9 @@ ServerEvents.tags('item', event => {
 		}
 	});
 
-	MANUAL_BLOCKS.forEach([family, block, suffix] => {
-		insertBlock(family, block, suffix);
-	});
+	MANUAL_BLOCKS.forEach(block => {
+		insertBlock(block[0], block[1], block[2]);
+	})
 
 	UNIFIED_FAMILIES.forEach(familyGroup => {
 		let mainFamily = BLOCK_MAP.get(familyGroup[0]);
@@ -255,6 +255,18 @@ ServerEvents.recipes(event => {
 			event.stonecutting(
 				Item.of(block.id, blockBaseValue),
 				`#kubejs:block/${family}`
+			);
+
+			let familyBlocks = blocks.map(familyBlock => familyBlock.id);
+			let basicBlock = deriveBasicBlock(familyBlocks, block);
+
+			if(basicBlock == undefined) {
+				return;
+			}
+
+			event.shapeless(
+				basicBlock,
+				[Item.of(block.id, blockBaseValue)]
 			);
 		});
 	});
