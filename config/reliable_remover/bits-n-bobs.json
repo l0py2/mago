@@ -1,0 +1,8 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/bits_n_bobs:.*_slab/",
+		"/bits_n_bobs:.*_stairs/",
+		"/bits_n_bobs:.*_wall/"
+	]
+}

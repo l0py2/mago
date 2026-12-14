@@ -1,0 +1,18 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/create:.*_door/",
+		"/create:.*_fence_gate/",
+		"/create:.*_ladder/",
+		"/create:.*_pane/",
+		"/create:.*_slab/",
+		"/create:.*_stairs/",
+		"/create:.*_trapdoor/",
+		"/create:.*_wall/"
+	],
+	"not": {
+		"patterns": [
+			"create:.*copycat.*"
+		]
+	}
+}

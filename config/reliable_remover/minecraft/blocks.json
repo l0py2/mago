@@ -1,0 +1,16 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/minecraft:.*_door/",
+		"/minecraft:.*_fence/",
+		"/minecraft:.*_fence_gate/",
+		"/minecraft:.*_ladder/",
+		"/minecraft:.*_pane/",
+		"/minecraft:.*_slab/",
+		"/minecraft:.*_stairs/",
+		"/minecraft:.*_trapdoor/",
+		"/minecraft:.*_wall/",
+		"/minecraft:.*_button/",
+		"/minecraft:.*_pressure_plate/"
+	]
+}

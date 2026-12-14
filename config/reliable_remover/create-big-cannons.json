@@ -1,0 +1,17 @@
+{
+	"action": "remove",
+	"patterns": [
+		"/createbigcannons:log_.*/",
+		"/createbigcannons:.*bronze.*/",
+		"/createbigcannons:.*nethersteel.*/",
+		"/createbigcannons:.*cast_iron.*/",
+		"/createbigcannons:.*wrought_iron.*/",
+		"/createbigcannons:.*_layer/",
+		"/createbigcannons:.*_cast_mould/",
+		"/createbigcannons:unbored_.*/",
+		"/createbigcannons:incomplete_.*/"
+	],
+	"items": [
+		"createbigcannons:casting_sand"
+	]
+}
