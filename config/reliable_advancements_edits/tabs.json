@@ -107,6 +107,30 @@
     "reliable_advancements:new_tab_2": {
       "title": "New Tab",
       "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+    },
+    "bits_n_tracks:translators_head": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "bits_n_tracks:translators_head"
+      ]
+    },
+    "tacz:root": {
+      "background": "tacz:textures/block/uv/pegboard_background.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "tacz:root"
+      ]
+    },
+    "vista:husbandry/absolute_cinema": {
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true,
+      "roots": [
+        "vista:husbandry/absolute_cinema"
+      ]
     }
   },
   "deleted_advancements": {
@@ -2047,6 +2071,156 @@
       "tab": "simulated:root",
       "title": "{\"translate\":\"advancement.simulated.that_should_do_for_now\"}",
       "icon": "simulated:red_portable_engine"
+    },
+    "bits_n_tracks:translators_head": {
+      "owner": "bits_n_tracks:translators_head",
+      "tab": "bits_n_tracks:translators_head",
+      "title": "{\"translate\":\"advancement.bits_n_tracks.translators_head\"}",
+      "icon": "bits_n_tracks:translators_head"
+    },
+    "tacz:root": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.root.title\"}",
+      "icon": "tacz:gun_smith_table"
+    },
+    "tacz:range_time": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.range_time.title\"}",
+      "icon": "tacz:target"
+    },
+    "tacz:arms_exhibition": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.arms_exhibition.title\"}",
+      "icon": "tacz:gun_pegboard"
+    },
+    "tacz:gun_smith_table": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.gun_smith_table.title\"}",
+      "icon": "tacz:gun_smith_table"
+    },
+    "tacz:ammo_workbench": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.ammo_workbench.title\"}",
+      "icon": "tacz:workbench_a"
+    },
+    "tacz:attachment_workbench": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.attachment_workbench.title\"}",
+      "icon": "tacz:workbench_c"
+    },
+    "tacz:craft_first_gun": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.craft_first_gun.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:display_case_place_gun": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.display_case_place_gun.title\"}",
+      "icon": "tacz:gun_display_case"
+    },
+    "tacz:faith_into_chamber": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.faith_into_chamber.title\"}",
+      "icon": "tacz:statue"
+    },
+    "tacz:target_hit": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.target_hit.title\"}",
+      "icon": "tacz:target"
+    },
+    "tacz:timeless_zero": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.timeless_zero.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:craft_first_attachment": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.craft_first_attachment.title\"}",
+      "icon": "tacz:attachment"
+    },
+    "tacz:times_changed": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.times_changed.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:pegboard_place_gun": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.pegboard_place_gun.title\"}",
+      "icon": "tacz:gun_pegboard"
+    },
+    "tacz:gunship": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.gunship.title\"}",
+      "icon": "minecraft:elytra"
+    },
+    "tacz:wings_of_theve": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.wings_of_theve.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:ammo_reserve": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.ammo_reserve.title\"}",
+      "icon": "tacz:ammo_box"
+    },
+    "tacz:invisible": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.invisible.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:hunt_showdown": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.hunt_showdown.title\"}",
+      "icon": "tacz:modern_kinetic_gun"
+    },
+    "tacz:full_assault": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.full_assault.title\"}",
+      "icon": "tacz:attachment"
+    },
+    "tacz:dodge_this": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.dodge_this.title\"}",
+      "icon": "minecraft:ender_pearl"
+    },
+    "tacz:bigger_ammo_reserve": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.bigger_ammo_reserve.title\"}",
+      "icon": "tacz:ammo_storage_diamond"
+    },
+    "tacz:sniper_showdown": {
+      "owner": "tacz:root",
+      "tab": "tacz:root",
+      "title": "{\"translate\":\"advancement.tacz.sniper_showdown.title\"}",
+      "icon": "tacz:attachment"
+    },
+    "vista:husbandry/absolute_cinema": {
+      "owner": "vista:husbandry/absolute_cinema",
+      "tab": "vista:husbandry/absolute_cinema",
+      "title": "{\"translate\":\"advancements.husbandry.vista.absolute_cinema.title\"}",
+      "icon": "vista:television"
     }
   },
   "derived_presentation": {
@@ -2108,6 +2282,19 @@
     "custom:start": {
       "title": "Start",
       "icon": "minecraft:crafting_table"
+    },
+    "tacz:root": {
+      "title": "TAC Zero",
+      "icon": "tacz:gun_smith_table",
+      "background": "tacz:textures/block/uv/pegboard_background.png"
+    },
+    "bits_n_tracks:translators_head": {
+      "title": "Lost in Translation",
+      "icon": "bits_n_tracks:translators_head"
+    },
+    "vista:husbandry/absolute_cinema": {
+      "title": "Absolute Cinema",
+      "icon": "vista:television"
     }
   }
 }

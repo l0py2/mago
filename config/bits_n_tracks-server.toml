@@ -25,24 +25,6 @@ debugLogging = false
 
 #Per size geometry. Sizes are tiny, intermediate, small, medium, medium-large and large.
 [geometry]
-	# Default: 0.25
-	# Range: 0.01 ~ 8.0
-	tinyCollisionRadius = 0.25
-	# Default: 0.375
-	# Range: 0.01 ~ 8.0
-	intermediateCollisionRadius = 0.375
-	# Default: 0.5
-	# Range: 0.01 ~ 8.0
-	smallCollisionRadius = 0.5
-	# Default: 0.75
-	# Range: 0.01 ~ 8.0
-	mediumCollisionRadius = 0.75
-	# Default: 0.875
-	# Range: 0.01 ~ 8.0
-	mediumLargeCollisionRadius = 0.875
-	# Default: 0.8
-	# Range: 0.01 ~ 8.0
-	largeCollisionRadius = 0.8
 	# Default: 0.35
 	# Range: 0.01 ~ 8.0
 	tinyTrackRadius = 0.35
@@ -61,43 +43,6 @@ debugLogging = false
 	# Default: 1.1
 	# Range: 0.01 ~ 8.0
 	largeTrackRadius = 1.1
-	# Default: -0.1
-	# Range: -8.0 ~ 8.0
-	tinyVerticalOffset = -0.1
-	# Default: -0.09
-	# Range: -8.0 ~ 8.0
-	intermediateVerticalOffset = -0.09
-	# Default: -0.08
-	# Range: -8.0 ~ 8.0
-	smallVerticalOffset = -0.08
-	# Default: 0.0
-	# Range: -8.0 ~ 8.0
-	mediumVerticalOffset = 0.0
-	# Default: 0.05
-	# Range: -8.0 ~ 8.0
-	mediumLargeVerticalOffset = 0.05
-	# Default: 0.1
-	# Range: -8.0 ~ 8.0
-	largeVerticalOffset = 0.1
-	#How much higher than its collision radius a cogwheel rests above the ground, in blocks. Set so the outside of the track rests on the ground: track radius plus half a track link, plus the vertical offset, less the collision radius.
-	# Default: 0.0625
-	# Range: -8.0 ~ 8.0
-	tinyVisualVerticalOffset = 0.0625
-	# Default: 0.0225
-	# Range: -8.0 ~ 8.0
-	intermediateVisualVerticalOffset = 0.0225
-	# Default: 0.0325
-	# Range: -8.0 ~ 8.0
-	smallVisualVerticalOffset = 0.0325
-	# Default: 0.0525
-	# Range: -8.0 ~ 8.0
-	mediumVisualVerticalOffset = 0.0525
-	# Default: 0.1625
-	# Range: -8.0 ~ 8.0
-	mediumLargeVisualVerticalOffset = 0.1625
-	# Default: 0.4625
-	# Range: -8.0 ~ 8.0
-	largeVisualVerticalOffset = 0.4625
 
 #How fast a track carries the vehicle. The speed a track aims for is fixed by its cogwheel sizes and its rotational speed, so a track always travels at the speed its links are moving. How hard it may push to get there is its grip.
 [drive]
@@ -105,7 +50,7 @@ debugLogging = false
 	# Default: 0.35
 	# Range: 0.0 ~ 1.0
 	tractionResponse = 0.35
-	#How hard a driven track can push for each point of stress impact of the cogwheels it wraps, the same stress impact Create charges per rpm. The push does not change with speed, so a heavier vehicle on the same tracks speeds up and climbs more slowly, and more or bigger cogwheels on a track push harder. Grip still limits it, and braking and holding still on a slope are not limited. 0 removes the limit.
+	#How hard a driven track can push for each point of stress impact it carries: the impact of the cogwheels it wraps plus its share of the vehicle's weight (see weightStressImpact), the same stress impact Create charges per rpm. The push does not change with speed, and more or bigger cogwheels on a track push harder. Grip still limits it, and braking and holding still on a slope are not limited. 0 removes the limit.
 	# Default: 8.0
 	# Range: 0.0 ~ 10000.0
 	trackDriveForce = 8.0
@@ -113,6 +58,18 @@ debugLogging = false
 	# Default: 120.0
 	# Range: 1.0 ~ 3600.0
 	maxTurnRate = 120.0
+	#Share of its grip a powered cogwheel without a track can use to drive, so wheels on bare cogwheels push only weakly and tracks do the real work. Sideways grip and braking are not affected. 0 lets bare cogwheels only roll.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	bareDriveGrip = 0.15
+	#Share of its own speed a track can drive a floating vehicle at by paddling with the underside of its belt in water. A track that also touches the bottom or the shore drives as on land and only paddles while it is slower than that, so it can climb out but is never held back. 0 turns paddling off.
+	# Default: 0.15
+	# Range: 0.0 ~ 1.0
+	waterSpeed = 0.15
+	#How hard a paddling track can push for each square block of belt underside in the water. The push is still limited by the track's stress impact, like on land.
+	# Default: 80.0
+	# Range: 0.0 ~ 10000.0
+	waterGrip = 80.0
 
 #Grip of the track on the ground. Only the track grips: cogwheels shape it and carry the suspension, and a cogwheel without a track rolls freely.
 [friction]
@@ -222,6 +179,10 @@ debugLogging = false
 	# Default: 8.0
 	# Range: 0.0 ~ 1024.0
 	largeStressImpact = 8.0
+	#Extra stress impact a vehicle's weight puts on its tracks, per kpg of the whole vehicle. It is shared evenly between the vehicle's tracks and spread over the cogwheels each track wraps, which carry it on top of their own stress impact. Create charges it per rpm like any stress impact, and each point of it also lets a track push harder (see trackDriveForce), so a heavy vehicle needs a stronger engine instead of slipping. 0 makes weight cost nothing.
+	# Default: 0.3
+	# Range: 0.0 ~ 64.0
+	weightStressImpact = 0.3
 
 #Sounds played by the suspension.
 [feedback]
