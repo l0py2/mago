@@ -48,7 +48,7 @@ mouseSensitivity:0.25
 damageTiltStrength:1.0
 highContrast:false
 narratorHotkey:true
-resourcePacks:[]
+resourcePacks:["tacz_resources","vanilla","mod_resources","moonlight:merged_pack"]
 incompatibleResourcePacks:[]
 lastServer:
 lang:en_us
@@ -158,6 +158,18 @@ key_crafting_on_a_stick.key.open_curios:key.keyboard.v
 key_key.createbigcannons.pitch_mode:key.keyboard.c
 key_key.createbigcannons.fire_controlled_cannon:key.mouse.left
 key_keyinfo.copycats.fill_copycat:key.keyboard.left.alt
+key_key.tacz.unload.desc:key.keyboard.r:ALT
+key_key.tacz.aim.desc:key.mouse.right
+key_key.tacz.crawl.desc:key.keyboard.c
+key_key.tacz.reload.desc:key.keyboard.r
+key_key.tacz.inspect.desc:key.keyboard.h
+key_key.tacz.fire_select.desc:key.keyboard.g
+key_key.tacz.melee.desc:key.keyboard.v
+key_key.tacz.zoom.desc:key.keyboard.v
+key_key.tacz.interact.desc:key.keyboard.o
+key_key.tacz.refit.desc:key.keyboard.z
+key_key.tacz.open_config.desc:key.keyboard.t:ALT
+key_key.tacz.shoot.desc:key.mouse.left
 key_powergrid.keyinfo.alternate_wire_placement:key.keyboard.left.control
 key_powergrid.keyinfo.rotate_component:key.keyboard.r
 key_powergrid.keyinfo.place_trace:key.keyboard.t
@@ -166,6 +178,7 @@ key_powergrid.keyinfo.pick_component:key.keyboard.s
 key_powergrid.keyinfo.switch_layer:key.keyboard.x
 key_key.toastcontrol.clear:key.keyboard.unknown
 key_key.kubejs.kubedex:key.keyboard.unknown
+key_key.incontrol.debug_mob:key.keyboard.i
 key_key.reliable_remover.emi_delete:key.keyboard.delete
 key_key.reliable_remover.jei_delete:key.keyboard.unknown
 key_key.jade.config:key.keyboard.unknown
@@ -175,6 +188,8 @@ key_key.jade.show_recipes:key.keyboard.unknown
 key_key.jade.show_uses:key.keyboard.unknown
 key_key.jade.narrate:key.keyboard.unknown
 key_key.jade.show_details:key.keyboard.unknown
+key_key.lrtactical.normal_attack.desc:key.mouse.left
+key_key.lrtactical.sp_attack.desc:key.mouse.right
 key_key.ponder.ponder:key.keyboard.w
 key_create.keyinfo.toolmenu:key.keyboard.left.alt
 key_create.keyinfo.toolbelt:key.keyboard.left.alt
