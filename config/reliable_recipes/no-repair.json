@@ -1,4 +1,4 @@
 {
 	"action": "prevent_repair",
-	"target": "#c:tools"
+	"target": "/.*/"
 }

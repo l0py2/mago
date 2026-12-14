@@ -1,0 +1,21 @@
+{
+	"action": "remove",
+	"patterns": [
+		".*:.*_door",
+		".*:.*_fence",
+		".*:.*_fence_gate",
+		".*:.*_ladder",
+		".*:.*_pane",
+		".*:.*_slab",
+		".*:.*_stairs",
+		".*:.*_trapdoor",
+		".*:.*_wall",
+		"minecraft:.*_button",
+		"minecraft:.*_pressure_plate"
+	],
+	"not": {
+		"patterns": [
+			".*copycat.*"
+		]
+	}
+}
