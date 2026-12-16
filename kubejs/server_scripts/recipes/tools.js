@@ -1,7 +1,9 @@
 ServerEvents.recipes(event => {
 	function newTool(item, silkTouch, recipePattern, recipeKeys) {
 		event.shaped(
-			`${item}[rarity="epic",enchantment_glint_override=false,enchantments={levels:{"minecraft:silk_touch":${silkTouch}}},unbreakable={}]`,
+			`${item}[rarity="epic",enchantment_glint_override=false,`
+			+ `enchantments={levels:{"minecraft:silk_touch":${silkTouch}}},`
+			+ 'unbreakable={}]',
 			recipePattern,
 			recipeKeys
 		);

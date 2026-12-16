@@ -1,8 +1,8 @@
 BlockEvents.modification(event => {
 	Ingredient.all.itemIds.forEach(item => {
-		let blockItem = Item.of(item).getBlock();
+		let blockItem = Item.of(item);
 
-		if(!blockItem) {
+		if(!blockItem.getBlock()) {
 			return;
 		}
 

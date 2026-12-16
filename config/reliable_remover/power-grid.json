@@ -1,9 +1,5 @@
 {
 	"action": "remove",
-	"patterns": [
-		"/powergrid:.*_slab/",
-		"/powergrid:.*_stairs/"
-	],
 	"items": [
 		"powergrid:portable_drill",
 		"powergrid:portable_saw"

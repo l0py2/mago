@@ -106,7 +106,9 @@
     },
     "reliable_advancements:new_tab_2": {
       "title": "New Tab",
-      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png"
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true
     },
     "bits_n_tracks:translators_head": {
       "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
@@ -131,6 +133,30 @@
       "roots": [
         "vista:husbandry/absolute_cinema"
       ]
+    },
+    "reliable_advancements:new_tab_3": {
+      "title": "New Tab",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true
+    },
+    "reliable_advancements:new_tab_4": {
+      "title": "New Tab",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true
+    },
+    "reliable_advancements:new_tab_5": {
+      "title": "Storage",
+      "icon": "minecraft:chest",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5
+    },
+    "reliable_advancements:new_tab_6": {
+      "title": "New Tab",
+      "background": "minecraft:textures/gui/advancements/backgrounds/stone.png",
+      "index": 5,
+      "deleted": true
     }
   },
   "deleted_advancements": {

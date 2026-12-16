@@ -78,4 +78,22 @@ ServerEvents.recipes(event => {
 	});
 
 	woodRecipes('bamboo', 'block');
+
+	event.shaped(
+		'minecraft:bamboo_block',
+		[
+			'AA',
+			'AA'
+		],
+		{ A: 'minecraft:bamboo' }
+	);
+
+	event.shaped(
+		'8x minecraft:stick',
+		[
+			'A ',
+			'A '
+		],
+		{ A: '#minecraft:planks' }
+	);
 });
