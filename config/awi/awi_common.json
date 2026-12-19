@@ -24,5 +24,6 @@
   "configVersion": 1,
   "logMoreStatistics": false,
   "showInGameNames": true,
-  "showCharts": true
+  "showCharts": true,
+  "disableTooltipScrolling": false
 }
