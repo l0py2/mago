@@ -13,10 +13,6 @@ ServerEvents.tags('block', event => {
 	Ingredient.all.itemIds.forEach(item => {
 		let blockItem = Item.of(item);
 
-		if(!blockItem.getBlock()) {
-			return;
-		}
-
 		event.add('minecraft:mineable/axe', item);
 		event.add('minecraft:mineable/shovel', item);
 		event.add('minecraft:mineable/hoe', item);
