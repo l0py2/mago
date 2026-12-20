@@ -2,6 +2,10 @@
     "name": "Mago",
     "version": "0.0.1",
     "overrides": [
-        "config"
-    ]
+        "config",
+        "defaultconfigs",
+	  "kubejs",
+	  "options.txt"
+    ],
+    "export_server_side_projects_to_client": true
 }

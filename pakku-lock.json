@@ -708,7 +708,7 @@
             ]
         },
         {
-            "pakku_id": "AUtx5rNQJveHvlLh",
+            "pakku_id": "ggFTBGOLhoZ2PlTt",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -723,29 +723,29 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "bits_n_tracks-3.2.0-alpha.70.jar",
+                    "file_name": "bits_n_tracks-3.1.0.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
                     "loaders": [
                         "neoforge"
                     ],
-                    "release_type": "alpha",
-                    "url": "https://cdn.modrinth.com/data/g9koB07q/versions/PYoQLNvS/bits_n_tracks-3.2.0-alpha.70.jar",
-                    "id": "PYoQLNvS",
+                    "release_type": "release",
+                    "url": "https://cdn.modrinth.com/data/g9koB07q/versions/tLjuPKdl/bits_n_tracks-3.1.0.jar",
+                    "id": "tLjuPKdl",
                     "parent_id": "g9koB07q",
                     "hashes": {
-                        "sha512": "afcc30eb215ce7a63b8a2c65f904734862d5e68e31f76ee9849982390a090734edadc5bf964719a0f87a326ed5bf181b9e7753fa90164ed5121bfcab45054984",
-                        "sha1": "b50eaa0d1fc6370f033cfb5d960e4f5e68ff973d"
+                        "sha512": "0db40e76d49517461dd04694e0d03491f8033374a4f3e08c4fdde56b0f9a4f96a99067a331b59ab93c45ae7c3ca126adc9f7a420fe0c2ab351a04afd7e1770aa",
+                        "sha1": "b475d00624dd4be7f6027e4caca56d95ca32ebd1"
                     },
                     "required_dependencies": [
-                        "LNytGWDc",
                         "T8bvmqVZ",
+                        "oWaK0Q19",
                         "T9PomCSv",
-                        "oWaK0Q19"
+                        "LNytGWDc"
                     ],
-                    "size": 1628226,
-                    "date_published": "2026-12-17T20:12:56.696523Z"
+                    "size": 1413200,
+                    "date_published": "2026-12-07T19:00:00.822403Z"
                 }
             ]
         },
@@ -2454,7 +2454,7 @@
             ]
         },
         {
-            "pakku_id": "eOKXa0YxXXEXGQqz",
+            "pakku_id": "9sQ7faThzfmOSmWm",
             "type": "MOD",
             "side": "BOTH",
             "slug": {
@@ -2469,7 +2469,7 @@
             "files": [
                 {
                     "type": "modrinth",
-                    "file_name": "sable-neoforge-1.21.1-2.0.6.jar",
+                    "file_name": "sable-neoforge-1.21.1-2.0.7.jar",
                     "mc_versions": [
                         "1.21.1"
                     ],
@@ -2477,16 +2477,16 @@
                         "neoforge"
                     ],
                     "release_type": "release",
-                    "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/fg9dTRz9/sable-neoforge-1.21.1-2.0.6.jar",
-                    "id": "fg9dTRz9",
+                    "url": "https://cdn.modrinth.com/data/T9PomCSv/versions/vmXpTRHT/sable-neoforge-1.21.1-2.0.7.jar",
+                    "id": "vmXpTRHT",
                     "parent_id": "T9PomCSv",
                     "hashes": {
-                        "sha512": "76d293ce751a01cb9c095a3659b0a41e03e005480bc9d76dfdc73ec7c2eabf7923740c7b077921d42616673c496cd5143569f2085ddcebe174fd91d81e2a04b8",
-                        "sha1": "cf46f7e8c1511f170abcdbee739944f0540549bf"
+                        "sha512": "3256611d44bb29e496e529adbaa00e9c7afea63b8f78241ee75bc8109d84526e32d92f040affa5491b8d4e5165d3c307474256607fe10545eb7ee130dd31f3eb",
+                        "sha1": "862dac46490b223a6fa1b3034a4689161a02a44c"
                     },
                     "required_dependencies": [],
-                    "size": 12986135,
-                    "date_published": "2026-10-03T04:17:59.727160Z"
+                    "size": 13035732,
+                    "date_published": "2026-12-20T03:35:55.339550Z"
                 }
             ]
         },
