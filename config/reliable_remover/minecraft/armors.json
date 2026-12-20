@@ -1,10 +1,6 @@
 {
 	"action": "remove",
 	"patterns": [
-		"/minecraft:.*_helmet/",
-		"/minecraft:.*_chestplate/",
-		"/minecraft:(?!netherite).*_leggings/",
-		"/minecraft:(?!netherite).*_boots/",
 		"/minecraft:.*_horse_armor/"
 	],
 	"items": [

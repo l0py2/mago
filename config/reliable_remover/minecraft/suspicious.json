@@ -1,0 +1,12 @@
+[
+	{
+		"action": "remove",
+		"items": ["minecraft:suspicious_sand"],
+		"replace_with": "minecraft:sand"
+	},
+	{
+		"action": "remove",
+		"items": ["minecraft:suspicious_gravel"],
+		"replace_with": "minecraft:gravel"
+	}
+]
